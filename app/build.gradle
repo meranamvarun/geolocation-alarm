@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.waybell.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.waybell.app'
+        minSdk 26
+        targetSdk 36
+        versionCode 3
+        versionName '1.2'
+
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    testOptions {
+        unitTests.all {
+            useJUnit()
+        }
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+}

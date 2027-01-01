@@ -1,0 +1,34 @@
+Waybell privacy policy
+Effective December 31, 2026 · Published by Varun MS
+
+Waybell helps you set a one-time alarm near a destination. You can use it without creating an account. The app has no advertising or analytics SDKs and does not operate a trip database. This policy explains the information used by Waybell and the services you choose to use with it.
+
+Before the first trip, Waybell explains that precise location is used during an active trip, including while the screen is locked or you switch apps. You must choose Continue before the Android location permission request. Waybell stores that choice in private app preferences so the disclosure is not repeated on each trip. Clearing app storage removes this saved choice.
+
+## Searching for a destination
+
+When you type at least two characters and pause, or tap Find, Waybell sends the search text to Android's geocoding service to suggest places. The service may process search terms online, including partial addresses you have not selected. To avoid place search, enter destination coordinates directly.
+
+## Location during an active trip
+
+After you start a trip, Waybell uses precise location to calculate straight-line distance to your destination on your phone. It checks recent location estimates, briefly requests network-assisted location when needed, and uses GPS. The foreground service continues checking when you switch apps or lock the screen. Location updates stop when the alarm starts ringing or you cancel tracking. Waybell does not save a route history.
+
+The trip notification shows trip status and distance progress while tracking, or the alarm status while ringing. It does not include the destination name. Android's notification settings control what appears on the lock screen. If notifications are disabled, open Waybell to cancel or dismiss the alarm.
+
+## Maps and shared locations
+
+If you tap the map link, Waybell passes the destination coordinates and label to the map app you open. A compatible external app can also send a location to Waybell. That app and the map provider handle information under their own policies.
+
+## Sounds and file access
+
+If you choose a sound, Waybell uses Android's picker to access and play it. The app can read the selected file's name and retain permission to read that file. A document provider may retrieve the file from cloud storage. Waybell does not upload your audio to its developer.
+
+## Storage and deletion
+
+Waybell stores the active destination coordinates, label, radius, alarm state and sound reference in private app storage so it can recover an interrupted session. Live location readings are processed in memory and are not saved as a route history. Canceling or dismissing clears the saved active trip. If Android abruptly stops the app, its saved record may remain until Waybell next opens. The last selection may remain visible in the form, and file access permissions may outlast a trip. Waybell releases unused audio file permissions when you change your sound or reopen the app.
+
+You can stop the alarm in Waybell, revoke location access in Android settings, or clear the app's storage or uninstall it to remove local app data. Uninstalling also revokes Waybell's persisted file access. These actions do not delete your original audio file or information independently retained by other providers.
+
+## Other providers and contact
+
+Your device's location and search services, map app, file provider and Google Play may process information under their own policies. If you email support, the developer receives your email address and message to respond to your request. You can request deletion of your correspondence by email. For questions or privacy requests about Waybell, contact developer Varun MS at varun.cse.nitap@gmail.com.
