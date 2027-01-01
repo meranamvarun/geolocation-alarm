@@ -315,7 +315,16 @@ public final class AlarmService extends Service implements LocationListener {
 
     @Override
     public void onProviderEnabled(String provider) {
-        if (engine != null) update("Waiting for GPS");
+        if (engine == null) return;
+        try {
+            // Resume at the acquisition rate even if the last fix was far away.
+            sample(1000);
+            handler.removeCallbacks(signalLost);
+            handler.postDelayed(signalLost, 21000);
+            update("Waiting for GPS");
+        } catch (SecurityException | IllegalArgumentException | IllegalStateException error) {
+            finishTrip("Could not resume GPS. Check location and alarm permissions.");
+        }
     }
 
     @Override

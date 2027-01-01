@@ -2,6 +2,8 @@
 build/
 **/build/
 .local/
+.scratch/
+*.dpapi
 local.properties
 .idea/
 *.iml
